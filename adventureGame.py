@@ -52,7 +52,7 @@ while True:
 
     choice = input("\nEnter your choice: ")
 
-# Desk
+    # Desk
 
     if choice == "1":
 
@@ -71,7 +71,7 @@ while True:
 
 
 
-# Clock Puzzle
+    # Clock Puzzle
 
 
 
@@ -110,7 +110,7 @@ while True:
 
 
 
-# Safe Puzzle
+    # Safe Puzzle
 
 
 
@@ -157,7 +157,7 @@ while True:
 
 
 
-# Mysterious Message
+    # Mysterious Message
 
 
 
@@ -205,7 +205,7 @@ while True:
 
 
 
-# Inventory
+    # Inventory
 
 
 
@@ -242,7 +242,7 @@ while True:
 
 
 
-#Clues
+    #Clues
 
 
 
@@ -274,7 +274,7 @@ while True:
 
 
 
-# Hint System
+    # Hint System
 
 
     elif choice == "7":
@@ -319,7 +319,7 @@ while True:
 
 
 
-# Final puzzle
+    # Final puzzle
 
 
 
@@ -368,7 +368,7 @@ while True:
 
 
 
-# Invalid Choice
+    # Invalid Choice
 
 
 
