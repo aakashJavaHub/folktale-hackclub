@@ -269,3 +269,178 @@ while True:
 
 
 
+
+
+
+
+
+# Hint System
+
+
+    elif choice == "7":
+
+        print("\n========== HINTS ==========")
+
+
+        print("1. Desk")
+        print("2. Clock")
+        print("3. Safe")
+        print("Mysterious Mesaage")
+        print("Final Puzzle")
+
+        hint = input("\nWhich puzzle needs a hint?")
+
+
+        if hint == "1":
+
+            print("Hint: Check inside the desk drawer.")
+
+        elif hint == "2":
+
+            print("Hint: Each number is multiplied by 2")
+
+        elif hint == "3":
+
+            print("Hint: Read the three instructions very carefully")
+
+        elif hint == "4":
+
+            print("Hint: Think of how the number is spelled.")
+
+        elif hint == "5":
+
+            print("Hint: Look at the number of clues you have collected")
+
+        else:
+
+            print("Invalid hint selection")
+
+
+
+
+
+# Final puzzle
+
+
+
+
+
+
+
+
+    elif choice == "8":
+
+        if safe_opened == True and clock_solved == True and message_solved == True:
+
+            print("\n======================================")
+            print("             FINAL PUZZLE")
+            print("======================================")
+
+
+            print("\nA final message appears of the door")
+            print("What is the missing number?")
+            print("3, 6, 12, __")
+
+
+            answer = input("\nEnter your answer")
+
+
+            if answer == "48":
+
+                print("\nThe Door unlocks")
+                print("You have solved the mysery")
+
+
+                final_solved = True
+                break
+
+            else:
+
+                print("Incorrect,the door remains locked.")
+
+
+        else:
+
+            print("You haven't collected enough evidence")
+            print("Solve the clock, safe, and message puzzles first")
+
+
+
+
+
+# Invalid Choice
+
+
+
+
+
+
+
+    else:
+
+        print("\n Invalid choice, enter a number from 1 to 8. ")
+
+
+
+
+
+
+
+
+
+
+# Endings
+
+
+
+
+
+
+
+
+
+
+
+
+
+if final_solved == True:
+
+    print("\n======================================")
+    print("                ENDING")
+    print("======================================")
+
+    if len(inventory) >= 3:
+
+        print("\nENDING 1: THE MASTER DETECTIVE")
+        print("You escaped with all the important evidence")
+        print("You discovered the detective's hidden secret")
+
+
+
+    elif len(clues) >= 3:
+
+        print("\nENDING 2: THE GREAT ESCAPE")
+        print("You solved the mysery and escaped")
+        print("However, some secrets remain undiscovered")
+
+
+
+    else:
+
+        print("\nENDING 3: THE MYSTERIOUS ESCAPE")
+        print("You escaped but never uncovered the entire truth")
+
+
+    print("Congratulations, " + name + "!")
+    print("Thank you for playing the detective's last case")
+
+
+
+
+
+
+
+
+
+
+
