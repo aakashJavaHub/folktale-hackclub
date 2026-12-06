@@ -40,7 +40,7 @@ def introduction():
     print("/nA message is written on the wall: ")
     print("Only those who solve the mystery may leave")
 
-    name = input("\nWhat is your name?")
+    name = input("\nWhat is your name? ")
 
     while name.strip() == "":
 
